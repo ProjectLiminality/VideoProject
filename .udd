@@ -6,6 +6,10 @@
   "liminalWebRelationships": [
     "fd95a30c-dbac-4ac4-9aff-34c60a122184"
   ],
-  "submodules": [],
-  "supermodules": []
+  "submodules": [
+    "rad:z4LNHXRyXdiFE9XP6uXzZTCwE87DN",
+    "rad:z2okM4akTXsQ3EVJJGr3gwnCNbMR7"
+  ],
+  "supermodules": [],
+  "radicleId": "rad:z2FnDa7b54QJrDpWSVPDX81ni7MiY"
 }
